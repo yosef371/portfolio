@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="auther" content="Eng.Yosef Tarek">
+    <title>My Resume</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="icon" href="image/html-icon-3d-rendering-illustration-vector.jpg">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">My project small portfolio</h1>
+            <nav class="nav-links">
+                <a href="#about" >About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">projects</a>
+                <a href="#certificates">certificates</a>
+                <a href="#contact">Contact Me</a>
+                
+            </nav>
+        </div>
+    </header>
+<!-- section about-me-section  -->
+    <section id="about" class="section about-me-section">
+        <div class="container">
+            <h2 class="section-title"></h2>
+            <p>I am a web developer specializing in front-end development. I have experience building fast, interactive, and responsive websites and web applications. I focus on providing an excellent user experience by writing clean and efficient code. I am always looking for an opportunity to apply my skills to new and innovative projects.</p>
+        </div>
+    </section>
+<!-- section skills-section  -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h3 class="section-title">My Skills and Programming Languages</h3>
+            <div class="skills-cards">
+                <div class="card">
+                    <i class="fab fa-html5 icon"></i>
+                    <h4>HTML5</h4>
+                    <p>The language for building the structure of web pages.</p>
+                </div>
+                <div class="card">
+                    <i class="fab fa-css3-alt icon"></i>
+                    <h4>CSS3</h4>
+                    <p>The language for designing and styling web pages.</p>
+                </div>
+                <div class="card">
+                    <i class="fab fa-js-square icon"></i>
+                    <h4>JavaScript</h4>
+                    <p>The language for adding interactivity and motion to websites.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+<section id="projects" class="section">
+  <h3 class="section-title">My Projects</h3>
+  <div class="card-container">
+    <div class="skill-card animate">
+      <img src="image/e-commerce.webp" alt="Project">
+      <h3>Project 1</h3>
+      <p>E-commerce website using HTML, CSS, JS</p>
+    </div>
+    <div class="skill-card animate">
+      <img src="image/protofolio.png" alt="Project">
+      <h3>Project 2</h3>
+      <p>Responsive portfolio with animations</p>
+    </div>
+    <div class="skill-card animate">
+      <img src="image/supplement store.webp" alt="Project">
+      <h3>Project 3</h3>
+      <p>supplement store website using HTML, CSS, JS</p>
+    </div>
+    <div class="skill-card animate">
+      <img src="image/nti images.png" alt="Project">
+      <h3>Project 4</h3>
+      <p>another task with NYI academy</p>
+    </div>
+  </div>
+</section>
+
+<!-- Certificates Section -->
+<section id="certificates" class="section">
+  <h3 class="section-title">Certificates</h3>
+  <div class="card-container">
+    <div class="skill-card animate">
+      <img src="image/nti images.png" alt="Certificate">
+      <h3>NTI</h3>
+      <p>Front-End Web Development (2025)</p>
+    </div>
+    <div class="skill-card animate">
+      <img src="image/images.jpeg" alt="Certificate">
+      <h3>MET Academy</h3>
+      <p>HTML, CSS, JS Course (2025)</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Me Section -->
+<section id="contact" class="section">
+  <h3 class="section-title">Contact Me</h3>
+  <form class="contact-form animate" onsubmit="submitForm(event)">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="subject" placeholder="Subject" required>
+    <textarea name="message" placeholder="Your Notes or Message..." rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+    <p id="form-status" class="form-status"></p>
+  </form>
+
+<!-- footer protofolio  -->
+    <footer class="footer" id="footer">
+        <div class="container">
+          <div class="links">
+          <i class="fa-brands fa-facebook"></i>
+          <a href="https://www.facebook.com/yousef.elmansi.2025?mibextid=wwXIfr&rdid=LtWSZgLwjNW8ZLEa&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1B113nPu9w%2F%3Fmibextid%3DwwXIfr#">Facebook</a>
+          <i class="fa-brands fa-instagram"></i>
+          <a href="https://www.instagram.com/yosef___elmansy/?igsh=bzg1a3IxaTZ4Ymht#">instagram</a>
+          <i class="fa-brands fa-github"></i>
+          <a href="https://github.com/yosef371?tab=repositories">GetHub</a>
+        
+          </div>
+            <p>&copy; Developer by Eng.Yosef Tarek </p>
+        </div>
+    </footer>
+   <!-- js  -->
+    <script>
+  function submitForm(event) {
+    event.preventDefault();
+    const status = document.getElementById('form-status');
+    status.textContent = "Thanks! Your message has been sent.";
+    event.target.reset();
+  }
+   </script>
+</body>
+</html>
